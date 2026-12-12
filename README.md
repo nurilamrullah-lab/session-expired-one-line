@@ -14,6 +14,10 @@ Entry for [Your Session Has Expired: The One-Line Version That Hurts](https://ma
 
 199 characters, one line. The notice first blames "15 minutes of inactivity" — while you were typing the whole time — then promises your 2,400-word draft was "archived securely", and lands on the final word: never.
 
+## Judging
+
+The judge compares lines two at a time, weighing comic timing first, then originality and economy of words. The setup never says the draft is lost — the last word does that.
+
 ## How it works
 
 `main.ts` writes the entry text to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`), guarding the 1–199 character gate and the single-line rule, then reads the file back and throws if it does not match the entry exactly.
